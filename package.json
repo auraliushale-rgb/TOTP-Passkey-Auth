@@ -1,0 +1,14 @@
+{
+  "name": "totp-passkey-auth",
+  "version": "0.1.0",
+  "description": "Portable TOTP and WebAuthn passkey verification helpers plus an Agent Skill",
+  "type": "module",
+  "exports": {
+    "./totp": "./totp-passkey-auth/assets/totp.cjs",
+    "./passkey": "./totp-passkey-auth/assets/passkey-adapter.mjs"
+  },
+  "files": ["totp-passkey-auth", "README.md"],
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test totp-passkey-auth/assets/totp.test.cjs totp-passkey-auth/assets/passkey-adapter.test.mjs"},
+  "dependencies": {"@simplewebauthn/server": "14.2.1"}
+}

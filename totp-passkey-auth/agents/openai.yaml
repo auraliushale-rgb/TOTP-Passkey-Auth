@@ -1,0 +1,4 @@
+interface:
+  display_name: "TOTP & Passkey Auth"
+  short_description: "Implement TOTP and WebAuthn passkeys"
+  default_prompt: "Use TOTP & Passkey Auth to implement secure TOTP and passkey authentication in the current project."
