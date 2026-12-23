@@ -7,8 +7,18 @@
     "./totp": "./totp-passkey-auth/assets/totp.cjs",
     "./passkey": "./totp-passkey-auth/assets/passkey-adapter.mjs"
   },
-  "files": ["totp-passkey-auth", "README.md"],
-  "engines": {"node": ">=20"},
-  "scripts": {"test": "node --test totp-passkey-auth/assets/totp.test.cjs totp-passkey-auth/assets/passkey-adapter.test.mjs"},
-  "dependencies": {"@simplewebauthn/server": "14.2.1"}
+  "files": [
+    "totp-passkey-auth",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test totp-passkey-auth/assets/totp.test.cjs totp-passkey-auth/assets/passkey-adapter.test.mjs"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "14.2.1"
+  }
 }
