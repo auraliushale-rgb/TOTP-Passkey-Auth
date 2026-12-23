@@ -4,11 +4,23 @@ A standalone, reusable Agent Skill and Node.js authentication reference package 
 
 ## Install and invoke the Skill
 
-Copy the entire `totp-passkey-auth/` folder into a Codex project's `.agents/skills/` (or `~/.agents/skills/` for user-wide installation). Invoke `$totp-passkey-auth` and ask Codex to integrate your authentication flows. Other Agent Skills-compatible assistants can import the same directory according to their installation workflow.
+Clone the repository, then copy the entire `totp-passkey-auth/` folder into a Codex project's `.agents/skills/` (or `~/.agents/skills/` for user-wide installation).
+
+```bash
+git clone https://github.com/auraliushale-rgb/TOTP-Passkey-Auth.git
+mkdir -p .agents/skills
+cp -R TOTP-Passkey-Auth/totp-passkey-auth .agents/skills/
+``` Invoke `$totp-passkey-auth` and ask Codex to integrate your authentication flows. Other Agent Skills-compatible assistants can import the same directory according to their installation workflow.
 
 ## Call from an application
 
-Clone or download this repository. From your own application, run `npm install /absolute/path/to/downloaded-repository` and import the runtime helpers:
+From your own application, install directly from GitHub:
+
+```bash
+npm install github:auraliushale-rgb/TOTP-Passkey-Auth
+```
+
+Or install a local clone with `npm install /absolute/path/to/downloaded-repository`. Then import the runtime helpers:
 
 ```js
 import { createPasskeyAdapter } from 'totp-passkey-auth/passkey';
