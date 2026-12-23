@@ -162,3 +162,7 @@ The tests use artificial credentials only. They do not certify a complete produc
 - [RFC 6238: TOTP](https://datatracker.ietf.org/doc/html/rfc6238)
 - [W3C Web Authentication](https://www.w3.org/TR/webauthn-3/)
 - [SimpleWebAuthn](https://simplewebauthn.dev/docs/packages/server) — used for maintained WebAuthn verification.
+
+## License
+
+This project is available under the [MIT License](LICENSE). Third-party dependencies retain their respective licenses.

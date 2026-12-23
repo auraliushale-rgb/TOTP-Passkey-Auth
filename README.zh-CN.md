@@ -162,3 +162,7 @@ npm test
 - [RFC 6238：TOTP](https://datatracker.ietf.org/doc/html/rfc6238)
 - [W3C Web Authentication](https://www.w3.org/TR/webauthn-3/)
 - [SimpleWebAuthn](https://simplewebauthn.dev/docs/packages/server)：用于维护中的 WebAuthn 验证库。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。第三方依赖仍适用其各自的许可证。
