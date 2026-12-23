@@ -1,8 +1,8 @@
 # TOTP 与通行密钥认证
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+简体中文 · [English](README.en.md)
 
-一个可重复使用的 Agent Skill 及 Node.js 参考程序包，用于为 Web 应用集成基于时间的一次性密码（TOTP）、WebAuthn 通行密钥和账户恢复。
+为网站提供动态验证器与通行密钥认证的设计与实现参考，涵盖基于时间的一次性密码（TOTP）、WebAuthn 注册与登录、恢复码及验证模块。既可以作为编程助手的 Skill 使用，也可以直接将 Node.js 模块接入应用。
 
 本项目独立于任何已部署应用。接入者使用各自的用户账户、依赖方配置、凭证存储、密钥和会话系统。程序包不会连接其他人的生产数据库，示例和测试只包含合成数据。
 
@@ -140,6 +140,7 @@ totp-passkey-auth/
 package.json
 package-lock.json
 README.md
+README.en.md
 README.zh-CN.md
 ```
 
